@@ -7,54 +7,16 @@ import './HomePage.css';
 export function HomePage() {
   return (
     <div className="page-enter home-page">
-      {/* 01 / Homepage opening */}
-      <section className="container home-opening" aria-label="Introduction">
-        <div className="home-opening__veil" aria-hidden="true">
-          <img
-            src="/photos/P1500816-2.jpg"
-            alt=""
-            className="home-opening__veil-image"
-          />
-        </div>
-
-        <div className="home-opening__content">
-          <p className="eyebrow home-opening__signature">
+      {/* Minimal opening & immediate story catalogue */}
+      <section className="container home-catalogue" aria-label="Story catalogue">
+        <header className="home-catalogue__header">
+          <p className="eyebrow home-catalogue__signature">
             {siteConfig.brand.signatureLine}
           </p>
-
-          <h1 className="serif-heading home-opening__title">
+          <h1 className="serif-heading home-catalogue__title">
             {siteConfig.brand.tagline}
           </h1>
-
-          <div className="prose-block home-opening__prose">
-            {siteConfig.homepage.paragraphs.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
-            <p className="home-opening__closing">
-              {siteConfig.homepage.closingLine}
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* 02 / Gallery introduction + Story catalogue */}
-      <section
-        className="container home-catalogue"
-        aria-labelledby="gallery-intro-heading"
-      >
-        <div className="home-catalogue__intro">
-          <h2
-            id="gallery-intro-heading"
-            className="serif-heading home-catalogue__heading"
-          >
-            {siteConfig.galleryIntro.heading}
-          </h2>
-          <div className="prose-block home-catalogue__prose">
-            {siteConfig.galleryIntro.paragraphs.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
-          </div>
-        </div>
+        </header>
 
         <div className="story-grid" role="list">
           {stories.map((story, idx) => (
@@ -76,13 +38,43 @@ export function HomePage() {
                 />
                 <div className="story-card__meta">
                   <span className="story-card__index">{story.index}</span>
-                  <h3 className="serif-heading story-card__title">
+                  <h2 className="serif-heading story-card__title">
                     {story.title}
-                  </h3>
+                  </h2>
                 </div>
               </Link>
             </article>
           ))}
+        </div>
+      </section>
+
+      {/* Quiet exhibition preface & gallery introduction */}
+      <section
+        className="container home-notes"
+        aria-labelledby="gallery-intro-heading"
+      >
+        <div className="home-notes__grid">
+          <div className="home-notes__aside">
+            <p className="eyebrow">Exhibition Note</p>
+            <h2
+              id="gallery-intro-heading"
+              className="serif-heading home-notes__heading"
+            >
+              {siteConfig.galleryIntro.heading}
+            </h2>
+          </div>
+
+          <div className="prose-block home-notes__prose">
+            {siteConfig.homepage.paragraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+            {siteConfig.galleryIntro.paragraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+            <p className="home-notes__closing">
+              {siteConfig.homepage.closingLine}
+            </p>
+          </div>
         </div>
       </section>
 

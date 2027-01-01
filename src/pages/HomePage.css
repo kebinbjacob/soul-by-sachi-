@@ -1,94 +1,22 @@
-.home-opening {
-  position: relative;
-  padding-top: clamp(2.5rem, 6vw, 5.5rem);
+.home-catalogue {
+  padding-top: clamp(1rem, 2.5vw, 2.25rem);
   padding-bottom: var(--space-lg);
 }
 
-.home-opening__content {
-  position: relative;
-  z-index: 1;
+.home-catalogue__header {
+  margin-bottom: clamp(2.75rem, 5.5vw, 4.5rem);
 }
 
-.home-opening__veil {
-  position: absolute;
-  top: clamp(0.5rem, 3vw, 2rem);
-  right: var(--gutter);
-  width: min(42vw, 500px);
-  aspect-ratio: 3 / 4;
-  pointer-events: none;
-  opacity: 0.16;
-  -webkit-mask-image: radial-gradient(
-    ellipse 64% 66% at 52% 48%,
-    rgba(0, 0, 0, 0.95) 0%,
-    rgba(0, 0, 0, 0.48) 34%,
-    rgba(0, 0, 0, 0.12) 56%,
-    transparent 76%
-  );
-  mask-image: radial-gradient(
-    ellipse 64% 66% at 52% 48%,
-    rgba(0, 0, 0, 0.95) 0%,
-    rgba(0, 0, 0, 0.48) 34%,
-    rgba(0, 0, 0, 0.12) 56%,
-    transparent 76%
-  );
+.home-catalogue__signature {
+  margin-bottom: 0.85rem;
 }
 
-.home-opening__veil-image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  filter: grayscale(100%) contrast(1.08) brightness(0.84);
-}
-
-.home-opening__signature {
-  margin-bottom: 1.5rem;
-}
-
-.home-opening__title {
-  font-size: clamp(2.125rem, 4.4vw, 3.375rem);
+.home-catalogue__title {
+  font-size: clamp(1.75rem, 3.2vw, 2.625rem);
   font-style: italic;
   font-weight: 300;
-  max-width: 24ch;
-  margin-bottom: clamp(2rem, 4vw, 3.25rem);
-}
-
-.home-opening__prose {
-  font-size: 0.96875rem;
-  color: var(--color-ink-secondary);
-}
-
-.home-opening__prose p:first-child {
   color: var(--color-ink);
-}
-
-.home-opening__closing {
-  padding-top: 0.5rem;
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 1.1875rem;
-  color: var(--color-ink);
-}
-
-/* Gallery introduction & catalogue */
-.home-catalogue {
-  padding-top: var(--space-lg);
-  padding-bottom: var(--space-lg);
-  border-top: 1px solid var(--color-rule);
-}
-
-.home-catalogue__intro {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1.75rem;
-  margin-bottom: clamp(4rem, 8vw, 6.5rem);
-}
-
-.home-catalogue__heading {
-  font-size: clamp(1.75rem, 3vw, 2.375rem);
-}
-
-.home-catalogue__prose {
-  color: var(--color-ink-secondary);
+  max-width: 28ch;
 }
 
 .story-grid {
@@ -131,12 +59,18 @@
   opacity: 0.65;
 }
 
-/* Artist's statement */
+/* Quiet exhibition note & Artist's statement */
+.home-notes,
 .home-statement {
   padding-top: var(--space-lg);
   border-top: 1px solid var(--color-rule);
 }
 
+.home-notes {
+  padding-bottom: var(--space-lg);
+}
+
+.home-notes__grid,
 .home-statement__grid {
   display: grid;
   grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
@@ -144,20 +78,28 @@
   align-items: start;
 }
 
+.home-notes__aside,
 .home-statement__aside {
   display: flex;
   flex-direction: column;
   gap: 1rem;
 }
 
+.home-notes__heading,
 .home-statement__heading {
   font-size: clamp(1.75rem, 3vw, 2.375rem);
 }
 
+.home-notes__prose,
 .home-statement__prose {
   color: var(--color-ink-secondary);
 }
 
+.home-notes__prose p:first-child {
+  color: var(--color-ink);
+}
+
+.home-notes__closing,
 .home-statement__attribution {
   padding-top: 0.75rem;
   font-family: var(--font-serif);
@@ -166,21 +108,7 @@
   color: var(--color-ink);
 }
 
-@media (min-width: 900px) {
-  .home-catalogue__intro {
-    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-    gap: clamp(2.5rem, 6vw, 5rem);
-    align-items: start;
-  }
-}
-
 @media (max-width: 760px) {
-  .home-opening__veil {
-    width: 78%;
-    right: 0;
-    opacity: 0.11;
-  }
-
   .story-grid {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 3.75rem;
@@ -190,6 +118,7 @@
     margin-top: 0;
   }
 
+  .home-notes__grid,
   .home-statement__grid {
     grid-template-columns: minmax(0, 1fr);
   }

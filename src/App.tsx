@@ -27,6 +27,13 @@ export function App() {
     <BrowserRouter>
       <ScrollToTop />
       <div className="gallery-atmosphere" aria-hidden="true" />
+      <div className="gallery-veil" aria-hidden="true">
+        <img
+          src="/photos/P1500816-2.jpg"
+          alt=""
+          className="gallery-veil__image"
+        />
+      </div>
       <div className="gallery-grain" aria-hidden="true" />
       <div className="gallery-shell">
         <Header />

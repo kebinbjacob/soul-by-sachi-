@@ -23,19 +23,19 @@
 }
 
 .exhibition-plate--alabaster {
-  background: linear-gradient(155deg, #161614 0%, #10100f 100%);
+  background: linear-gradient(155deg, #f5f1eb 0%, #ede7de 100%);
 }
 
 .exhibition-plate--linen {
-  background: linear-gradient(160deg, #181715 0%, #111110 100%);
+  background: linear-gradient(160deg, #f0ebe3 0%, #e7e0d6 100%);
 }
 
 .exhibition-plate--stone {
-  background: linear-gradient(150deg, #1b1a18 0%, #131312 100%);
+  background: linear-gradient(150deg, #ebe5dc 0%, #dfd8ce 100%);
 }
 
 .exhibition-plate--mist {
-  background: linear-gradient(165deg, #171716 0%, #101010 100%);
+  background: linear-gradient(165deg, #eceae6 0%, #e0ddd7 100%);
 }
 
 .exhibition-plate__image {
@@ -72,14 +72,14 @@
 .exhibition-plate__mat {
   position: absolute;
   inset: clamp(1.25rem, 4%, 2.5rem);
-  border: 1px solid rgba(237, 234, 227, 0.06);
+  border: 1px solid rgba(24, 23, 21, 0.055);
   pointer-events: none;
   transition: border-color var(--duration-slow) var(--ease-gallery);
 }
 
 .exhibition-plate.is-interactive:hover .exhibition-plate__mat,
 .story-card:hover .exhibition-plate__mat {
-  border-color: rgba(237, 234, 227, 0.14);
+  border-color: rgba(24, 23, 21, 0.12);
 }
 
 .exhibition-plate__label {

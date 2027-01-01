@@ -1,20 +1,20 @@
 :root {
-  /* Darkroom monochromatic palette calibrated to Sachi's photographs */
-  --color-canvas: #0c0b0a;
-  --color-surface: #151412;
-  --color-surface-alt: #1b1a18;
-  --color-surface-mist: #191918;
-  --color-ink: #edeae3;
-  --color-ink-secondary: #a29c94;
-  --color-ink-muted: #6c6760;
-  --color-rule: rgba(237, 234, 227, 0.11);
-  --color-edge: rgba(237, 234, 227, 0.075);
-  --color-lightbox-backdrop: rgba(8, 8, 7, 0.96);
+  /* Warm monochromatic gallery palette: warm white, off-white, soft grey, near-black */
+  --color-canvas: #faf8f5;
+  --color-surface: #f2ede6;
+  --color-surface-alt: #eae3da;
+  --color-surface-mist: #e5e1dc;
+  --color-ink: #181715;
+  --color-ink-secondary: #66625c;
+  --color-ink-muted: #9a948c;
+  --color-rule: rgba(24, 23, 21, 0.11);
+  --color-edge: rgba(24, 23, 21, 0.06);
+  --color-lightbox-backdrop: rgba(250, 248, 245, 0.96);
 
-  /* Image-sampled atmospheric glow tones (P1600283, P1630150, P1690335) */
-  --glow-alabaster: rgba(201, 193, 186, 0.068);
-  --glow-linen: rgba(180, 174, 166, 0.042);
-  --glow-shadow: rgba(25, 25, 25, 0.48);
+  /* Soft daylight washes calibrated to warm linen & alabaster tones */
+  --glow-alabaster: rgba(241, 234, 224, 0.72);
+  --glow-linen: rgba(231, 223, 212, 0.48);
+  --glow-shadow: rgba(220, 212, 201, 0.32);
 
   /* Typography */
   --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;

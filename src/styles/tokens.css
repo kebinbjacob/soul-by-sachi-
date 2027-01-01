@@ -1,0 +1,39 @@
+:root {
+  /* Darkroom monochromatic palette calibrated to Sachi's photographs */
+  --color-canvas: #0c0b0a;
+  --color-surface: #151412;
+  --color-surface-alt: #1b1a18;
+  --color-surface-mist: #191918;
+  --color-ink: #edeae3;
+  --color-ink-secondary: #a29c94;
+  --color-ink-muted: #6c6760;
+  --color-rule: rgba(237, 234, 227, 0.11);
+  --color-edge: rgba(237, 234, 227, 0.075);
+  --color-lightbox-backdrop: rgba(8, 8, 7, 0.96);
+
+  /* Image-sampled atmospheric glow tones (P1600283, P1630150, P1690335) */
+  --glow-alabaster: rgba(201, 193, 186, 0.068);
+  --glow-linen: rgba(180, 174, 166, 0.042);
+  --glow-shadow: rgba(25, 25, 25, 0.48);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Editorial measure & layout */
+  --container-max: 1240px;
+  --prose-max: 58ch;
+  --gutter: clamp(1.5rem, 5vw, 4.5rem);
+
+  /* Vertical rhythm */
+  --space-xs: 0.75rem;
+  --space-sm: 1.5rem;
+  --space-md: 3rem;
+  --space-lg: clamp(4.5rem, 8vw, 7.5rem);
+  --space-xl: clamp(6rem, 12vw, 11rem);
+
+  /* Subtle, unhurried gallery transitions */
+  --ease-gallery: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-slow: 850ms;
+  --duration-medium: 500ms;
+}

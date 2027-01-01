@@ -1,0 +1,57 @@
+.contact-page {
+  padding-top: clamp(3rem, 7vw, 6.5rem);
+  padding-bottom: clamp(2rem, 5vw, 4rem);
+}
+
+.contact-page__inner {
+  max-width: 58ch;
+}
+
+.contact-page__eyebrow {
+  margin-bottom: 1rem;
+}
+
+.contact-page__title {
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+  margin-bottom: clamp(2rem, 4.5vw, 3.25rem);
+}
+
+.contact-page__prose {
+  color: var(--color-ink-secondary);
+}
+
+.contact-page__prose p:first-child {
+  color: var(--color-ink);
+}
+
+.contact-page__attribution {
+  padding-top: 0.75rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.125rem;
+  color: var(--color-ink);
+}
+
+.contact-page__channels {
+  margin-top: clamp(2.5rem, 5vw, 3.5rem);
+  padding-top: 2rem;
+  border-top: 1px solid var(--color-rule);
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contact-page__channel {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--color-ink);
+  transition: opacity var(--duration-medium) var(--ease-gallery);
+}
+
+.contact-page__channel:hover {
+  opacity: 0.58;
+}
+
+.contact-page__separator {
+  color: var(--color-ink-muted);
+}

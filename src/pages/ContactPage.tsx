@@ -27,7 +27,10 @@ export function ContactPage() {
             href={`mailto:${contactPage.channels.email}`}
             className="contact-page__channel"
           >
-            Email
+            <span className="contact-page__channel-label">Email</span>
+            <span className="contact-page__channel-value">
+              {contactPage.channels.email}
+            </span>
           </a>
           <span className="contact-page__separator" aria-hidden="true">
             &middot;
@@ -38,7 +41,10 @@ export function ContactPage() {
             rel="noreferrer"
             className="contact-page__channel"
           >
-            Instagram
+            <span className="contact-page__channel-label">Instagram</span>
+            <span className="contact-page__channel-value">
+              {contactPage.channels.instagramHandle}
+            </span>
           </a>
         </div>
       </div>

@@ -37,21 +37,37 @@
   padding-top: 2rem;
   border-top: 1px solid var(--color-rule);
   display: inline-flex;
-  align-items: center;
-  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1.5rem 2.25rem;
 }
 
 .contact-page__channel {
-  font-family: var(--font-serif);
-  font-size: 1.25rem;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.35rem;
   color: var(--color-ink);
   transition: opacity var(--duration-medium) var(--ease-gallery);
 }
 
+.contact-page__channel-label {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.contact-page__channel-value {
+  font-family: var(--font-sans);
+  font-size: 0.78125rem;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-secondary);
+}
+
 .contact-page__channel:hover {
-  opacity: 0.58;
+  opacity: 0.65;
 }
 
 .contact-page__separator {
   color: var(--color-ink-muted);
+  padding-top: 0.15rem;
 }

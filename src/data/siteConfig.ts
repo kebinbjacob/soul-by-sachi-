@@ -46,7 +46,7 @@ export const siteConfig = {
     ],
     attribution: '— Sachi',
     channels: {
-      email: 'hello@soulbysachi.com',
+      email: 'info@soulbysachi.com',
       instagramHandle: '@soulbysachi',
       instagramUrl: 'https://instagram.com/soulbysachi',
     },

@@ -42,7 +42,7 @@ export const stories: Story[] = [
     poetry:
       'Before the world became familiar, before words found their meaning, there was only warmth, quietness and the gentle wonder of existence.',
     cover: {
-      // src: '/photos/P1680108.jpg',
+      src: '/photos/P1680108.jpg',
       alt: 'Newborn sleeping peacefully wrapped in draped white linen',
       aspectRatio: '3/4',
       tone: 'alabaster',
@@ -51,7 +51,7 @@ export const stories: Story[] = [
       {
         id: 'btw-01',
         plateNumber: 'Plate I',
-        // src: '/photos/P1500783-2.jpg',
+        src: '/photos/P1500783-2.jpg',
         alt: 'Black-and-white study of a sleeping newborn nestled in soft white linen',
         aspectRatio: '4/3',
         placement: 'hero',
@@ -60,7 +60,7 @@ export const stories: Story[] = [
       {
         id: 'btw-02',
         plateNumber: 'Plate II',
-        // src: '/photos/P1680108.jpg',
+        src: '/photos/P1680108.jpg',
         alt: 'Monochrome portrait of a newborn resting in flowing knit linen',
         aspectRatio: '3/4',
         placement: 'offset-left',
@@ -69,7 +69,7 @@ export const stories: Story[] = [
       {
         id: 'btw-03',
         plateNumber: 'Plate III',
-        // src: '/photos/P1710529-Edit.jpg',
+        src: '/photos/P1710529-Edit.jpg',
         alt: 'Quiet black-and-white portrait of a newborn resting against soft white fabric',
         aspectRatio: '3/4',
         placement: 'offset-right',
@@ -84,7 +84,7 @@ export const stories: Story[] = [
     poetry:
       'Within those tiny hands rests an entire lifetime of possibilities. A world yet to be discovered, held for a moment within another’s embrace.',
     cover: {
-      // src: '/photos/P1500816-2.jpg',
+      src: '/photos/P1500816-2.jpg',
       alt: 'Close-up black-and-white study of tiny newborn fingers holding a parent’s finger',
       aspectRatio: '3/4',
       tone: 'linen',
@@ -93,7 +93,7 @@ export const stories: Story[] = [
       {
         id: 'lu-01',
         plateNumber: 'Plate I',
-        // src: '/photos/P1600283.jpg',
+        src: '/photos/P1600283.jpg',
         alt: 'Overhead study of a sleeping newborn in natural skin tones wrapped in white knit',
         aspectRatio: '4/3',
         placement: 'hero',
@@ -102,7 +102,7 @@ export const stories: Story[] = [
       {
         id: 'lu-02',
         plateNumber: 'Plate II',
-        // src: '/photos/P1500816-2.jpg',
+        src: '/photos/P1500816-2.jpg',
         alt: 'Delicate newborn fingers resting around a parent’s finger in monochrome',
         aspectRatio: '3/4',
         placement: 'offset-left',
@@ -112,7 +112,7 @@ export const stories: Story[] = [
       {
         id: 'lu-03',
         plateNumber: 'Plate III',
-        // src: '/photos/P1500778-2.jpg',
+        src: '/photos/P1500778-2.jpg',
         alt: 'Intimate black-and-white detail of tiny newborn toes and soft limb',
         aspectRatio: '3/4',
         placement: 'offset-right',
@@ -127,7 +127,7 @@ export const stories: Story[] = [
     poetry:
       'Somewhere between a breath and a dream, life reveals its softest form. Nothing to prove, nothing to become. Simply existing.',
     cover: {
-      // src: '/photos/P1630210.jpg',
+      src: '/photos/P1630210.jpg',
       alt: 'Swaddled newborn sleeping peacefully in natural soft light',
       aspectRatio: '3/4',
       tone: 'stone',
@@ -136,7 +136,7 @@ export const stories: Story[] = [
       {
         id: 'itq-01',
         plateNumber: 'Plate I',
-        // src: '/photos/P1630150-Edit.jpg',
+        src: '/photos/P1630150-Edit.jpg',
         alt: 'Sleeping newborn curled beside a small knitted bear in quiet daylight',
         aspectRatio: '3/4',
         placement: 'hero',
@@ -145,7 +145,7 @@ export const stories: Story[] = [
       {
         id: 'itq-02',
         plateNumber: 'Plate II',
-        // src: '/photos/P1630200.jpg',
+        src: '/photos/P1630200.jpg',
         alt: 'Newborn resting calmly on soft linen in gentle natural tones',
         aspectRatio: '3/4',
         placement: 'offset-left',
@@ -155,7 +155,7 @@ export const stories: Story[] = [
       {
         id: 'itq-03',
         plateNumber: 'Plate III',
-        // src: '/photos/P1630210.jpg',
+        src: '/photos/P1630210.jpg',
         alt: 'Wrapped newborn sleeping in stillness against soft white fleece',
         aspectRatio: '3/4',
         placement: 'offset-right',
@@ -170,7 +170,7 @@ export const stories: Story[] = [
     poetry:
       'Long before a name could be spoken or a smile could be returned, there was a love that asked for nothing and gave everything.',
     cover: {
-      // src: '/photos/P1690335.jpg',
+      src: '/photos/P1690335.jpg',
       alt: 'Intimate black-and-white portrait of parents leaning close over their newborn',
       aspectRatio: '3/4',
       tone: 'mist',
@@ -179,7 +179,7 @@ export const stories: Story[] = [
       {
         id: 'wlb-01',
         plateNumber: 'Plate I',
-        // src: '/photos/P1690335.jpg',
+        src: '/photos/P1690335.jpg',
         alt: 'Low-key monochrome portrait of mother and father watching over their sleeping baby',
         aspectRatio: '3/4',
         placement: 'hero',
@@ -188,7 +188,7 @@ export const stories: Story[] = [
       {
         id: 'wlb-02',
         plateNumber: 'Plate II',
-        // src: '/photos/P1510061-2.jpg',
+        src: '/photos/P1510061-2.jpg',
         alt: 'Luminous window-lit black-and-white portrait of parents cradling their newborn',
         aspectRatio: '3/4',
         placement: 'offset-left',
@@ -198,7 +198,7 @@ export const stories: Story[] = [
       {
         id: 'wlb-03',
         plateNumber: 'Plate III',
-        // src: '/photos/P1510114.jpg',
+        src: '/photos/P1510114.jpg',
         alt: 'Father kissing mother’s forehead as they hold their sleeping baby close',
         aspectRatio: '3/4',
         placement: 'offset-right',

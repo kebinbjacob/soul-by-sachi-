@@ -45,6 +45,7 @@ export function ExhibitionPlate({
           alt={alt}
           loading={priority ? 'eager' : 'lazy'}
           decoding="async"
+          draggable={false}
           className={`exhibition-plate__image ${imageLoaded ? 'is-loaded' : ''}`}
           onLoad={() => setImageLoaded(true)}
           onError={() => setImageError(true)}

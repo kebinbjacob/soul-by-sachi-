@@ -1,10 +1,12 @@
 import { useMemo, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
+import { siteConfig } from '../data/siteConfig';
 import {
   getAdjacentStories,
   getStoryBySlug,
   type StoryPlate,
 } from '../data/stories';
+import { usePageMeta } from '../hooks/usePageMeta';
 import { ExhibitionPlate } from '../components/ExhibitionPlate';
 import { Lightbox } from '../components/Lightbox';
 import './StoryPage.css';
@@ -48,6 +50,16 @@ export function StoryPage() {
   const { slug } = useParams<{ slug: string }>();
   const story = getStoryBySlug(slug);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  usePageMeta({
+    title: story
+      ? `${story.title} — ${siteConfig.brand.name}`
+      : `${siteConfig.brand.name} — ${siteConfig.brand.signatureLine}`,
+    description: story ? story.poetry : siteConfig.brand.tagline,
+    path: story ? `/story/${story.slug}` : '/',
+    image: story?.cover.src ?? siteConfig.defaultOgImage,
+    type: 'article',
+  });
 
   const sequenceRows = useMemo(() => {
     if (!story) return [];

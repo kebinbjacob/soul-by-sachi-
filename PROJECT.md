@@ -143,7 +143,19 @@ Update the `<img src="/photos/..." />` inside `.gallery-veil` in `src/App.tsx`, 
 
 ---
 
-## 7. Development, Build & Git Notes
+## 7. SEO & Security Architecture
+
+- **Dynamic Per-Route Metadata** (`src/hooks/usePageMeta.ts`): Updates `<title>`, `<meta name="description">`, `<link rel="canonical">`, Open Graph (`og:*`), and Twitter Card tags across `/`, `/story/:slug`, and `/contact` using `siteConfig.siteUrl` (`https://soul-by-sachi.amplify.app`).
+- **Crawlability & Structured Data**:
+  - `index.html`: Static Open Graph, Twitter Card, `robots`, `author`, `referrer`, SVG favicon (`public/favicon.svg`), and `schema.org/ImageGallery` JSON-LD.
+  - `public/robots.txt` & `public/sitemap.xml`: Allow indexing and list all 6 public routes.
+- **AWS Amplify Edge Security Headers** (`customHttp.yml`): Configures `Strict-Transport-Security`, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `Permissions-Policy`, `Content-Security-Policy` (including `frame-ancestors 'none'` and `upgrade-insecure-requests`), and asset cache rules.
+- **Production Bundle Hardening** (`vite.config.ts`): Disables public production source maps (`sourcemap: false`) and injects a strict `<meta http-equiv="Content-Security-Policy">` during `vite build`.
+- **Link & Asset Hardening**: External links use `rel="noopener noreferrer"`, and gallery images disable drag selection (`draggable={false}`, `user-select: none`).
+
+---
+
+## 8. Development, Build & Git Notes
 
 ```bash
 npm install      # Install dependencies

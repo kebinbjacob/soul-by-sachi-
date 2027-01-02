@@ -31,6 +31,7 @@ export function App() {
         <img
           src="/photos/P1500816-2.jpg"
           alt=""
+          draggable={false}
           className="gallery-veil__image"
         />
       </div>

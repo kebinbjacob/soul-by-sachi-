@@ -43,6 +43,8 @@
   height: 100%;
   object-fit: cover;
   opacity: 0;
+  user-select: none;
+  -webkit-user-drag: none;
   transition:
     transform var(--duration-slow) var(--ease-gallery),
     opacity var(--duration-slow) var(--ease-gallery);

@@ -1,4 +1,6 @@
 export const siteConfig = {
+  siteUrl: 'https://soul-by-sachi.amplify.app',
+  defaultOgImage: '/photos/P1680108.jpg',
   brand: {
     name: 'Soul by Sachi',
     signatureLine: 'The poetry of being new.',

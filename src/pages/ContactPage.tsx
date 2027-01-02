@@ -1,8 +1,15 @@
 import { siteConfig } from '../data/siteConfig';
+import { usePageMeta } from '../hooks/usePageMeta';
 import './ContactPage.css';
 
 export function ContactPage() {
   const { contactPage } = siteConfig;
+
+  usePageMeta({
+    title: `${contactPage.heading} — Contact · ${siteConfig.brand.name}`,
+    description: contactPage.paragraphs[0],
+    path: '/contact',
+  });
 
   return (
     <section
@@ -38,7 +45,7 @@ export function ContactPage() {
           <a
             href={contactPage.channels.instagramUrl}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="contact-page__channel"
           >
             <span className="contact-page__channel-label">Instagram</span>

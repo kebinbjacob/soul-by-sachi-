@@ -1,10 +1,17 @@
 import { Link } from 'react-router-dom';
 import { siteConfig } from '../data/siteConfig';
 import { stories } from '../data/stories';
+import { usePageMeta } from '../hooks/usePageMeta';
 import { ExhibitionPlate } from '../components/ExhibitionPlate';
 import './HomePage.css';
 
 export function HomePage() {
+  usePageMeta({
+    title: `${siteConfig.brand.name} — ${siteConfig.brand.signatureLine}`,
+    description: `A personal fine-art newborn photography gallery. ${siteConfig.brand.tagline}`,
+    path: '/',
+  });
+
   return (
     <div className="page-enter home-page">
       {/* Minimal opening & immediate story catalogue */}

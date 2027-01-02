@@ -40,7 +40,9 @@ d:\Soul by Sachi
     │   ├── Header.tsx / .css         # Wordmark + strict Home / Contact nav
     │   ├── Footer.tsx / .css         # Closing line, brand mark, copyright
     │   ├── ExhibitionPlate.tsx / .css# Borderless photo / tonal placeholder renderer
-    │   └── Lightbox.tsx / .css       # Portal-mounted full-viewport exhibition viewer
+    │   ├── Lightbox.tsx / .css       # Portal-mounted full-viewport exhibition viewer
+    │   ├── SignatureLogo.tsx / .css  # Calligraphic letter-by-letter signature animation
+    │   └── SignatureSplash.tsx / .css# Session-once warm-white opening splash overlay
     └── pages/
         ├── HomePage.tsx / .css       # Minimal story catalogue + below-fold editorial notes
         ├── StoryPage.tsx / .css      # Self-contained story exhibition + diptych rhythm
@@ -100,8 +102,12 @@ Full-viewport, distraction-free exhibition viewer for `StoryPage`.
 - **Keyboard & Accessibility**: `role="dialog"`, `aria-modal="true"`, locks body scroll while open, supports `Escape`, `ArrowLeft`, and `ArrowRight`.
 
 ### `Header` & `Footer` (`src/components/Header.tsx`, `src/components/Footer.tsx`)
-- `Header`: Wordmark link to `/` + `NavLink` items for `Home` (`/`, `end`) and `Contact` (`/contact`) with animated underline on `.is-active`.
-- `Footer`: Top hairline border, closing italic serif line, brand wordmark, and copyright from `siteConfig`.
+- `Header`: Signature logo (`/signature.png`) linking to `/` + `NavLink` items for `Home` (`/`, `end`) and `Contact` (`/contact`) with animated underline on `.is-active`.
+- `Footer`: Top hairline border, closing italic serif line, signature logo (`/signature.png`), and copyright from `siteConfig`.
+
+### `SignatureLogo` & `SignatureSplash` (`src/components/SignatureLogo.tsx`, `src/components/SignatureSplash.tsx`)
+- `SignatureLogo`: Animates Sachi's custom transparent signature (`public/signature.png`) using a 12-path SVG `<mask>` (`pathLength={100}`) tracing every individual letter sequentially (`S` → `o` → `u` → `l` → `b` → `y` → `S` → `a` → `c` → `h` → `i` → `i`-dot) followed by a full-alpha settle frame.
+- `SignatureSplash`: Full-viewport pure white (`#ffffff`) splash overlay played once per browser session (`sessionStorage` key `soulbysachi_intro_seen`), automatically bypassed under `prefers-reduced-motion: reduce`, with a discreet `Skip` button and `Escape` key handler.
 
 ---
 
@@ -147,7 +153,7 @@ Update the `<img src="/photos/..." />` inside `.gallery-veil` in `src/App.tsx`, 
 
 - **Dynamic Per-Route Metadata** (`src/hooks/usePageMeta.ts`): Updates `<title>`, `<meta name="description">`, `<link rel="canonical">`, Open Graph (`og:*`), and Twitter Card tags across `/`, `/story/:slug`, and `/contact` using `siteConfig.siteUrl` (`https://soul-by-sachi.amplify.app`).
 - **Crawlability & Structured Data**:
-  - `index.html`: Static Open Graph, Twitter Card, `robots`, `author`, `referrer`, SVG favicon (`public/favicon.svg`), and `schema.org/ImageGallery` JSON-LD.
+  - `index.html`: Static Open Graph, Twitter Card, `robots`, `author`, `referrer`, signature monogram favicon (`public/favicon.png`), and `schema.org/ImageGallery` JSON-LD.
   - `public/robots.txt` & `public/sitemap.xml`: Allow indexing and list all 6 public routes.
 - **AWS Amplify Edge Security Headers** (`customHttp.yml`): Configures `Strict-Transport-Security`, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `Permissions-Policy`, `Content-Security-Policy` (including `frame-ancestors 'none'` and `upgrade-insecure-requests`), and asset cache rules.
 - **Production Bundle Hardening** (`vite.config.ts`): Disables public production source maps (`sourcemap: false`) and injects a strict `<meta http-equiv="Content-Security-Policy">` during `vite build`.

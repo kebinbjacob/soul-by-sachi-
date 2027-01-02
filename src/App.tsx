@@ -8,6 +8,7 @@ import {
 } from 'react-router-dom';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
+import { SignatureSplash } from './components/SignatureSplash';
 import { HomePage } from './pages/HomePage';
 import { StoryPage } from './pages/StoryPage';
 import { ContactPage } from './pages/ContactPage';
@@ -26,6 +27,7 @@ export function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <SignatureSplash />
       <div className="gallery-atmosphere" aria-hidden="true" />
       <div className="gallery-veil" aria-hidden="true">
         <img

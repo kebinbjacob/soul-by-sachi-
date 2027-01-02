@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { siteConfig } from '../data/siteConfig';
 import './Footer.css';
 
@@ -10,7 +11,18 @@ export function Footer() {
         </p>
 
         <div className="site-footer__meta">
-          <span className="site-footer__brand">{siteConfig.brand.name}</span>
+          <Link
+            to="/"
+            className="site-footer__brand"
+            aria-label={siteConfig.brand.name}
+          >
+            <img
+              src="/signature.png"
+              alt={siteConfig.brand.name}
+              draggable={false}
+              className="site-footer__logo"
+            />
+          </Link>
           <span className="site-footer__copyright">
             {siteConfig.footer.copyright}
           </span>

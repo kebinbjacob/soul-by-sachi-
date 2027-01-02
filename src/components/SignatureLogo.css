@@ -1,0 +1,117 @@
+.signature-logo {
+  width: min(74vw, 480px);
+  user-select: none;
+}
+
+.signature-logo__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.signature-letter {
+  stroke-dasharray: 102;
+  stroke-dashoffset: 102;
+  animation-name: drawLetter;
+  animation-fill-mode: forwards;
+  animation-timing-function: cubic-bezier(0.28, 0.08, 0.25, 1);
+}
+
+/* S -> o -> u -> l */
+.signature-letter--1 {
+  animation-duration: 380ms;
+  animation-delay: 120ms;
+}
+
+.signature-letter--2 {
+  animation-duration: 210ms;
+  animation-delay: 480ms;
+}
+
+.signature-letter--3 {
+  animation-duration: 220ms;
+  animation-delay: 680ms;
+}
+
+.signature-letter--4 {
+  animation-duration: 240ms;
+  animation-delay: 890ms;
+}
+
+/* b -> y */
+.signature-letter--5 {
+  animation-duration: 250ms;
+  animation-delay: 1180ms;
+}
+
+.signature-letter--6 {
+  animation-duration: 280ms;
+  animation-delay: 1420ms;
+}
+
+/* S -> a -> c -> h -> i -> dot */
+.signature-letter--7 {
+  animation-duration: 340ms;
+  animation-delay: 1750ms;
+}
+
+.signature-letter--8 {
+  animation-duration: 210ms;
+  animation-delay: 2080ms;
+}
+
+.signature-letter--9 {
+  animation-duration: 190ms;
+  animation-delay: 2280ms;
+}
+
+.signature-letter--10 {
+  animation-duration: 260ms;
+  animation-delay: 2460ms;
+}
+
+.signature-letter--11 {
+  animation-duration: 180ms;
+  animation-delay: 2710ms;
+}
+
+.signature-letter--12 {
+  animation-duration: 120ms;
+  animation-delay: 2900ms;
+}
+
+.signature-stroke-settle {
+  opacity: 0;
+  animation: settleSignature 240ms ease-out 2960ms forwards;
+}
+
+@keyframes drawLetter {
+  from {
+    stroke-dashoffset: 102;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes settleSignature {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signature-letter {
+    stroke-dashoffset: 0;
+    animation: none;
+  }
+
+  .signature-stroke-settle {
+    opacity: 1;
+    animation: none;
+  }
+}

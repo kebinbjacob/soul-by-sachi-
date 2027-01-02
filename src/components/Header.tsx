@@ -6,8 +6,17 @@ export function Header() {
   return (
     <header className="site-header">
       <div className="container site-header__inner">
-        <Link to="/" className="site-header__wordmark">
-          {siteConfig.brand.name}
+        <Link
+          to="/"
+          className="site-header__wordmark"
+          aria-label={siteConfig.brand.name}
+        >
+          <img
+            src="/signature.png"
+            alt={siteConfig.brand.name}
+            draggable={false}
+            className="site-header__logo"
+          />
         </Link>
 
         <nav className="site-header__nav" aria-label="Primary">
